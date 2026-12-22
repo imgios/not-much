@@ -10,6 +10,8 @@
 
 > 🧪 Demo: https://imgios.github.io/not-much/
 
+> 📖 Docs: https://deepwiki.com/imgios/not-much
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## Getting Started
