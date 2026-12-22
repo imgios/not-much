@@ -145,7 +145,7 @@ kbd {
 }
 
 .post article h5::before {
-  content: "###### ";
+  content: "##### ";
   color: var(--secondary);
 }
 
