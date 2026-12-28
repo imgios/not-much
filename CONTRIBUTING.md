@@ -8,10 +8,10 @@ Please note we have a code of conduct, please follow it in all your interactions
 
 | Instance | Branch Name | Description |
 |----------|-------------|-------------|
-| Stable | main | Accepts merges from Working and Hotfixes |
-| Working | dev | Accepts merges from Topics and Hotfixes |
-| Topics | <ul><li>feature/feature-name</li><li>fix/bug-name</li><li>docs/docs-name</li></ul> | Always branch off HEAD of Working |
-| Hotfix | hotfix/hotfix-name | Always branch off Stable |
+| Stable | <code>main</code> | Accepts merges from Working and Hotfixes |
+| Working | <code>dev</code> | Accepts merges from Topics and Hotfixes |
+| Topics | <ul><li><code>feature/feature-name</code></li><li><code>fix/bug-name</code></li><li><code>docs/docs-name</code></li></ul> | Always branch off HEAD of Working |
+| Hotfix | <code>hotfix/hotfix-name</code> | Always branch off Stable |
 
 ## Pull Request Process
 
